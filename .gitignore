@@ -1,0 +1,18 @@
+# UE5 build, cache, and packaged outputs
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+
+# Packaged/cooked project files
+Content/Paks/*.ucas
+Content/Paks/*.pak
+*.ucas
+*.pak
+*.exe
+*.dll
+*.pdb
+*.app
+*.dSYM
+*.log
