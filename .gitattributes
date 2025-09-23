@@ -5,19 +5,13 @@
 *.tga filter=lfs diff=lfs merge=lfs -text
 *.fbx filter=lfs diff=lfs merge=lfs -text
 
-# Force C++ for source files
+# Force UE5 binary assets to count as C++
 *.uasset linguist-language=C++
 *.umap linguist-language=C++
 
-# Treat UE5 asset/project files as vendored
-*.uasset linguist-vendored
-*.umap linguist-vendored
-*.uproject linguist-vendored
-*.ini linguist-vendored
-
-# Ignore build/output folders for language stats
+# Ignore cache/build folders so they don’t skew stats
 Binaries/** linguist-vendored
+DerivedDataCache/** linguist-vendored
 Intermediate/** linguist-vendored
 Saved/** linguist-vendored
 .vs/** linguist-vendored
-
