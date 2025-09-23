@@ -1,0 +1,4 @@
+// dummy.cpp
+namespace Dummy {
+    class Dummy { };
+}
